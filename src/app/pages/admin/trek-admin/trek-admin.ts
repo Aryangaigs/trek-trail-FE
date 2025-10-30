@@ -39,8 +39,9 @@ export class TrekAdmin {
         console.log("Treks:", res);
         this.treks = res.data || [];
       },
-      error: (err) => console.error("Error:", err)
+      error: (err) => console.error("Error::", err)
     });
+    
   }
 
   toggleForm() {
