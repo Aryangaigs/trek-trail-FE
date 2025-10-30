@@ -1,0 +1,14 @@
+<div *ngIf="trek" class="trek-detail">
+  <img [src]="trek.imagePath" alt="{{ trek.name }}" class="trek-image">
+
+  <h1>{{ trek.name }}</h1>
+  <p><strong>Location:</strong> {{ trek.location }}</p>
+  <p><strong>Date:</strong> {{ trek.date }}</p>
+  <p><strong>Difficulty:</strong> {{ trek.difficulty }}</p>
+  <p><strong>Price:</strong> ₹{{ trek.price }}</p>
+
+  <h2>Itinerary</h2>
+  <p>{{ trek.itinerary }}</p>
+
+  <button (click)="goToBooking()" class="book-btn">Book Now</button>
+</div>

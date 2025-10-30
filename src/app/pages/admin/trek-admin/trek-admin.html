@@ -1,0 +1,47 @@
+<<div>
+  <h2>Manage Treks</h2>
+
+  <button class="toggle-btn" (click)="toggleForm()">
+    {{ showForm ? 'Close Form' : 'Add New Trek' }}
+  </button>
+
+  <div *ngIf="showForm" class="form-container">
+    <form (ngSubmit)="onSubmit()">
+      <input type="text" placeholder="Name" [(ngModel)]="trek.name" name="name" required>
+      <input type="text" placeholder="Location" [(ngModel)]="trek.location" name="location" required>
+      <input type="date" [(ngModel)]="trek.date" name="date" required>
+      <input type="text" placeholder="Difficulty" [(ngModel)]="trek.difficulty" name="difficulty" required>
+      <input type="number" placeholder="Price" [(ngModel)]="trek.price" name="price" required>
+      <textarea placeholder="Itinerary" [(ngModel)]="trek.itinerary" name="itinerary"></textarea>
+      <input type="file" (change)="onFileSelected($event)">
+
+      <button type="submit" class="submit-btn">{{ isEditing ? 'Update Trek' : 'Add Trek' }}</button>
+    </form>
+  </div>
+
+  <table class="trek-table">
+    <thead>
+      <tr>
+        <th>Name</th>
+        <th>Location</th>
+        <th>Date</th>
+        <th>Difficulty</th>
+        <th>Price (₹)</th>
+        <th>Actions</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr *ngFor="let t of treks">
+        <td>{{ t.name }}</td>
+        <td>{{ t.location }}</td>
+        <td>{{ t.date }}</td>
+        <td>{{ t.difficulty }}</td>
+        <td>{{ t.price | currency:'INR':'symbol':'1.0-0' }}</td>
+        <td>
+          <button class="edit-btn" (click)="editTrek(t)">Edit</button>
+          <button class="delete-btn" (click)="deleteTrek(t.id)">Delete</button>
+        </td>
+      </tr>
+    </tbody>
+  </table>
+</div>

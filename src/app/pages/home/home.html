@@ -1,0 +1,35 @@
+<!-- Hero Section -->
+<div class="hero-section">
+  <div class="hero-content">
+    <h1>Embrace the Journey, Conquer the Peaks</h1>
+    
+    <button class="btn-primary" (click)="scrollToTreks()">
+      Explore Treks
+    </button>
+  </div>
+</div>
+
+<!-- Treks Section -->
+<section id="treks" class="treks-section">
+  <h2>Explore Our Treks</h2>
+  <p class="subtitle">
+    Discover a wide range of treks suitable for all skill levels. From beginner-friendly trails
+    to challenging mountain expeditions, we have something for everyone.
+  </p>
+
+  <div class="trek-cards">
+    <div class="trek-card" *ngFor="let t of treks">
+      <img [src]="t.imagePath" alt="{{ t.name }}">
+      <h3>{{ t.name }}</h3>
+      <p>{{ t.location }}</p>
+      <p class="price">₹{{ t.price }}</p>
+      <button class="btn-secondary" (click)="viewDetails(t.id)">View Details</button>
+    </div>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer>
+  
+  <p>©2024 Trekker's Hub. All rights reserved.</p>
+</footer>

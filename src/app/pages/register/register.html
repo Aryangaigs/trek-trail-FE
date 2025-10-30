@@ -1,0 +1,59 @@
+<div class="register-container">
+  <h2>Register</h2>
+
+  <form #registerForm="ngForm" (ngSubmit)="onSubmit(registerForm)">
+    
+    <!-- Full Name -->
+    <label for="name">Full Name</label>
+    <input 
+      type="text" 
+      id="name" 
+      name="name" 
+      ngModel 
+      required 
+      pattern="^[A-Za-z ]+$"
+      #name="ngModel"
+    />
+    <div *ngIf="name.invalid && name.touched" style="color:red; font-size:13px;">
+      <span *ngIf="name.errors?.['required']">Full Name is required.</span>
+      <span *ngIf="name.errors?.['pattern']">Only alphabets allowed (no numbers/symbols).</span>
+    </div>
+
+    <!-- Email -->
+    <label for="email">Email</label>
+    <input 
+      type="email" 
+      id="email" 
+      name="email" 
+      ngModel 
+      required 
+      #email="ngModel"
+    />
+    <div *ngIf="email.invalid && email.touched" style="color:red; font-size:13px;">
+      <span *ngIf="email.errors?.['required']">Email is required.</span>
+      <span *ngIf="email.errors?.['email']">Enter a valid email.</span>
+    </div>
+
+    <!-- Password -->
+    <label for="password">Password</label>
+    <input 
+      type="password" 
+      id="password" 
+      name="password" 
+      ngModel 
+      required
+    />
+
+    <!-- Confirm Password -->
+    <label for="confirmPassword">Confirm Password</label>
+    <input 
+      type="password" 
+      id="confirmPassword" 
+      name="confirmPassword" 
+      ngModel 
+      required
+    />
+
+    <button type="submit" [disabled]="registerForm.invalid">Register</button>
+  </form>
+</div>

@@ -1,0 +1,101 @@
+.trek-detail {
+  max-width: 1000px;
+  margin: 40px auto;
+  padding: 30px;
+  background: linear-gradient(135deg, #f9fafb, #eef2f7);
+  border-radius: 16px;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.trek-header {
+  text-align: center;
+  margin-bottom: 25px;
+}
+
+.trek-header h1 {
+  font-size: 2.2rem;
+  color: #1a1a2e;
+  margin-bottom: 10px;
+}
+
+.trek-header p {
+  color: #6b7280;
+  font-size: 1.1rem;
+}
+
+.trek-image {
+  width: 100%;
+  height: 400px;
+  object-fit: cover;
+  border-radius: 12px;
+  margin-bottom: 25px;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.2);
+}
+
+.trek-info {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+  margin-bottom: 30px;
+}
+
+.trek-info div {
+  background: white;
+  padding: 15px 20px;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+
+.trek-info h3 {
+  margin: 0;
+  color: #374151;
+  font-size: 1rem;
+  font-weight: 600;
+}
+
+.trek-info p {
+  margin: 5px 0 0;
+  color: #111827;
+  font-size: 1rem;
+}
+
+.itinerary {
+  margin-bottom: 30px;
+}
+
+.itinerary h2 {
+  font-size: 1.5rem;
+  margin-bottom: 15px;
+  color: #1a1a2e;
+  border-left: 4px solid #1a73e8;
+  padding-left: 10px;
+}
+
+.itinerary p {
+  color: #374151;
+  line-height: 1.6;
+}
+
+.book-btn {
+  display: block;
+  margin: 0 auto;
+  padding: 14px 28px;
+  background: linear-gradient(135deg, #1a73e8, #155ab6);
+  color: white;
+  font-size: 1.1rem;
+  font-weight: 600;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.book-btn:hover {
+  background: linear-gradient(135deg, #155ab6, #0d3c91);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 12px rgba(0,0,0,0.2);
+}
+

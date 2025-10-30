@@ -1,0 +1,112 @@
+h2 {
+  font-family: Arial, sans-serif;
+  color: #1976d2;
+  margin-bottom: 15px;
+}
+
+/* Toggle Add Form Button */
+.toggle-btn {
+  background-color: #1976d2;
+  color: white;
+  border: none;
+  padding: 8px 16px;
+  margin-bottom: 15px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: background-color 0.2s ease;
+}
+
+.toggle-btn:hover {
+  background-color: #115293;
+}
+
+/* Form Styling */
+.form-container form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.form-container input, 
+.form-container textarea, 
+.form-container button {
+  padding: 8px;
+  border-radius: 4px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+}
+
+.submit-btn {
+  background-color: #1976d2;
+  color: white;
+  border: none;
+  cursor: pointer;
+  font-weight: 600;
+  transition: background-color 0.2s ease;
+}
+
+.submit-btn:hover {
+  background-color: #115293;
+}
+
+/* Trek Table Styling */
+.trek-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-family: Arial, sans-serif;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.trek-table th, .trek-table td {
+  padding: 12px 15px;
+  text-align: left;
+  border-bottom: 1px solid #ddd;
+}
+
+.trek-table th {
+  background-color: #1976d2;
+  color: white;
+  font-weight: 600;
+}
+
+.trek-table tr:nth-child(even) {
+  background-color: #f9f9f9;
+}
+
+.trek-table tr:hover {
+  background-color: #e3f2fd;
+}
+
+/* Action Buttons */
+.edit-btn {
+  background-color: #1976d2;
+  color: white;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-weight: 600;
+  margin-right: 5px;
+  transition: background-color 0.2s ease;
+}
+
+.edit-btn:hover {
+  background-color: #115293;
+}
+
+.delete-btn {
+  background-color: #d32f2f;
+  color: white;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: background-color 0.2s ease;
+}
+
+.delete-btn:hover {
+  background-color: #b71c1c;
+}

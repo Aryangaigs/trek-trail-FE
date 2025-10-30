@@ -1,0 +1,36 @@
+<h2>Booking Management</h2>
+<div *ngIf="loading" class="loading">Loading bookings...</div>
+
+<table *ngIf="!loading" class="booking-table">
+  <thead>
+    <tr>
+      <th>ID</th>
+      <th>Trek</th>
+      <th>Leader</th>
+      <th>Contact</th>
+      <th>Members</th>
+      <th>Total Amount</th>
+      <th>Status</th>
+      <th>Action</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr *ngFor="let b of bookings">
+      <td>{{ b.id }}</td>
+      <td>{{ b.trek_name }}</td>
+      <td>{{ b.leader_name }}</td>
+      <td>{{ b.contact }}</td>
+      <td>{{ b.no_of_members }}</td>
+      <td>{{ b.total_amount | currency:'INR':'symbol':'1.0-0' }}</td>
+      <td>{{ b.status }}</td>
+      <td>
+        <button 
+          class="cancel-btn"
+          [disabled]="b.status === 'cancelled'" 
+          (click)="cancelBooking(b.id)">
+          Cancel
+        </button>
+      </td>
+    </tr>
+  </tbody>
+</table>

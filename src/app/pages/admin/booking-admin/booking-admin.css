@@ -1,0 +1,59 @@
+.booking-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-family: Arial, sans-serif;
+  margin-top: 20px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.booking-table th, .booking-table td {
+  padding: 12px 15px;
+  text-align: left;
+  border-bottom: 1px solid #ddd;
+}
+
+.booking-table th {
+  background-color: #1976d2; /* Blue header */
+  color: white;
+  font-weight: 600;
+}
+
+.booking-table tr:nth-child(even) {
+  background-color: #f9f9f9;
+}
+
+.booking-table tr:hover {
+  background-color: #e3f2fd;
+}
+
+.loading {
+  font-size: 18px;
+  color: #1976d2;
+  margin: 20px 0;
+}
+
+/* Cancel button */
+.cancel-btn {
+  background-color: #d32f2f;
+  color: white;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: background-color 0.2s ease;
+}
+
+.cancel-btn:disabled {
+  background-color: #ccc;
+  cursor: not-allowed;
+}
+
+.cancel-btn:hover:not(:disabled) {
+  background-color: #b71c1c;
+}
+h2 {
+  font-family: Arial, sans-serif;
+  color: #1976d2;
+  margin-bottom: 15px;
+}

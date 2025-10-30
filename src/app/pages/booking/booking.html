@@ -1,0 +1,47 @@
+<div class="booking-container">
+  <h2>Book Trek: {{ trekName }}</h2>
+
+  <form [formGroup]="bookingForm">
+    <!-- Booking Type Tabs -->
+    <div class="booking-type">
+      <input type="radio" id="solo" formControlName="isSolo" [value]="true">
+      <label for="solo">Solo Traveller</label>
+
+      <input type="radio" id="group" formControlName="isSolo" [value]="false">
+      <label for="group">Group Booking</label>
+    </div>
+
+    <!-- Leader Info -->
+    <div>
+      <label for="leaderName">Leader Name:</label>
+      <input id="leaderName" formControlName="leaderName" type="text" placeholder="Full Name">
+
+      <label for="contact">Contact Number:</label>
+      <input id="contact" formControlName="contact" type="tel" placeholder="9876543210">
+    </div>
+
+    <!-- Emergency Contact (solo only) -->
+    <div *ngIf="bookingForm.get('isSolo')?.value">
+      <label for="emergencyContact">Emergency Contact:</label>
+      <input id="emergencyContact" formControlName="emergencyContact" type="tel" placeholder="Emergency No.">
+    </div>
+
+    <!-- Group Booking -->
+    <div *ngIf="!bookingForm.get('isSolo')?.value">
+      <label for="noOfMembers">Number of Members:</label>
+      <input id="noOfMembers" formControlName="noOfMembers" type="number" min="1" (change)="updateMembers()">
+
+      <div formArrayName="members">
+        <div *ngFor="let m of members.controls; let i = index" [formGroupName]="i" class="member-card">
+          <h4>Member {{ i + 1 }}</h4>
+          <input formControlName="name" placeholder="Member Name">
+          <input formControlName="age" type="number" placeholder="Age">
+        </div>
+      </div>
+    </div>
+
+    <!-- Submit & Pay -->
+    <button type="button" (click)="submitAndPay()">Submit & Pay</button>
+  </form>
+</div>
+

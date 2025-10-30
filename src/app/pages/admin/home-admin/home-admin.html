@@ -1,0 +1,16 @@
+<h1>homeadmin works</h1>
+<div class="admin-layout">
+  <!-- Sidebar -->
+  <div class="sidebar">
+    <h2>Admin Panel</h2>
+    <ul>
+      <li routerLink="trekadmin" routerLinkActive="active">Manage Treks</li>
+      <li routerLink="bookingadmin" routerLinkActive="active">Manage Bookings</li>
+    </ul>
+  </div>
+
+  <!-- Content -->
+  <div class="admin-content">
+    <router-outlet></router-outlet>
+  </div>
+</div>
